@@ -78,3 +78,8 @@ toàn bộ list mỗi lần, không overwrite lịch sử cũ). Mỗi entry là 
 
 Trong production nên thay bằng append-only database (vd. PostgreSQL) thay
 vì file JSON cục bộ.
+
+## Reflection & Evaluation
+
+- Trả lời 3 câu hỏi suy ngẫm cuối bài: [REFLECTION.md](REFLECTION.md)
+- Kết quả test, checklist tự đánh giá: [EVALUATION.md](EVALUATION.md)
